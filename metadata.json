@@ -1,0 +1,6 @@
+{
+  "name": "Tamil Payment Reminder",
+  "description": "Application simple et intelligente pour gérer et rappeler les paiements clients mensuels en français et tamoul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
